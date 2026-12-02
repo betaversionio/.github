@@ -1,3 +1,5 @@
+<img alt="BetaVersion.IO: Always in beta. Always shipping." src="https://raw.githubusercontent.com/betaversionio/.github/main/profile/assets/banner-dark.jpg" width="100%">
+
 ## Hey, welcome to BetaVersion.IO 👋
 
 We're an open-source community building **tools, templates, and technologies** that help developers ship faster, learn better, and build production-grade software.
